@@ -1,5 +1,6 @@
-langchain
-langchain-openai
+langchain<1.0
+langchain-openai<1.0
 streamlit
 streamlit-chat
 #so that these can be downloaded before running the chatbot.
+#below 1.0 because langchain 1.0 took out langchain.chains, which the chatbot uses.
